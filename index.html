@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafetria</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">
+            <h1><i class="fa-solid fa-burger"></i> Quick Bites</h1>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="cart.html" class="cart-icon">Cart <span id="cart-count">0</span></a></li>
+            <li><a href="order.html">Orders</a></li>
+            <li><a href="#" onclick="logout()">Logout</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h2 style="font-family:cursive;">GRAB A QUICK BITE</h2>
+        <p>Delicious food, quick service, and easy online ordering. Skip the queue and enjoy your meal!</p>
+        <a href="menu.html" class="btn">Order Now</a>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="feature-card">
+            <i class="fas fa-leaf"></i>
+            <h3>Fresh Food</h3>
+            <p>We use only the freshest ingredients to prepare healthy and tasty meals every day.</p>
+        </div>
+        <div class="feature-card">
+            <i class="fas fa-bolt"></i>
+            <h3>Quick Service</h3>
+            <p>Get your food ready in minutes. No more long waiting times during busy hours.</p>
+        </div>
+        <div class="feature-card">
+            <i class="fas fa-mobile-alt"></i>
+            <h3>Online Ordering</h3>
+            <p>Order from anywhere using your mobile or laptop easily.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer style="background: var(--secondary-color); color: white; text-align: center; padding: 2rem;">
+        <p>&copy; 2020 Quick Bites. An online food ordering platform.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

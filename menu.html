@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - College Cafeteria</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">
+            <h1><i class="fa-solid fa-burger"></i> Quick Bites</h1>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="cart.html" class="cart-icon">Cart <span id="cart-count">0</span></a></li>
+            <li><a href="order.html">Orders</a></li>
+            <li><a href="#" onclick="logout()">Logout</a></li>
+        </ul>
+    </nav>
+
+    <div class="menu-header">
+        <h2>Our Delicious Menu</h2>
+        <p>Choose from a wide variety of snacks, meals, and beverages.</p>
+    </div>
+
+    <div class="categories">
+        <button class="cat-btn active">All</button>
+        <button class="cat-btn">Snacks</button>
+        <button class="cat-btn">Fast Food</button>
+        <button class="cat-btn">Beverages</button>
+        <button class="cat-btn">Meals</button>
+    </div>
+
+    <div id="menu-grid" class="menu-grid">
+        <!-- Menu items will be injected by JavaScript -->
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

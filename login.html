@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Online Food Ordering System</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-card">
+            <h2><i class="fas fa-utensils"></i>Login</h2>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="studentId">Email ID</label>
+                    <input type="text" id="studentId" placeholder="Enter your Email ID" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="Enter your password" required>
+                </div>
+                <button type="submit" class="btn" style="width: 100%; margin-top: 1rem;">Login</button>
+            </form>
+            <p style="margin-top: 1.5rem; font-size: 0.9rem; color: var(--light-text);">
+                Default credentials: Any ID/Password
+            </p>
+            
+            <hr style="border: none; border-top: 1px solid #ddd; margin: 1.5rem 0;">
+            <div style="text-align: center;">
+                <a href="admin.html" style="color: var(--primary-color); font-weight: 600; font-size: 0.95rem; text-decoration: none; transition: 0.3s;">
+                    <i class="fas fa-user-shield" style="margin-right: 5px;"></i> Admin Access
+                </a>
+            </div>
+
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

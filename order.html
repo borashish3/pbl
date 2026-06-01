@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Online Food Ordering System</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">
+            <h1><i class="fa-solid fa-burger"></i> Quick Bites</h1>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="cart.html" class="cart-icon">Cart <span id="cart-count">0</span></a></li>
+            <li><a href="order.html">Orders</a></li>
+            <li><a href="#" onclick="logout()">Logout</a></li>
+        </ul>
+    </nav>
+
+    <div class="order-container">
+        <div class="checkout-form">
+            <h3>Checkout Details</h3>
+            <form id="checkoutForm" style="margin-top: 1.5rem;">
+    <div class="form-group">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" placeholder="Enter your full name" required>
+    </div>
+    
+    <div class="form-group">
+        <label for="studentId"> Email ID</label>
+        <input type="text" id="studentId" placeholder="Enter your  Email ID" required>
+    </div>
+    <div class="form-group">
+        <label for="payment">Payment Method</label>
+        <select id="payment" style="width: 100%; padding: 0.8rem; border: 1px solid #ddd; border-radius: 8px;">
+            <option value="upi">UPI (GPay / PhonePay)</option>
+            <option value="cash">Cash on Delivery</option>
+        </select>
+    </div>
+    <button type="submit" class="btn" style="width: 100%; margin-top: 1rem;">Place Order</button>
+</form>
+        </div>
+
+        <div class="order-summary">
+            <h3>Order Summary</h3>
+            <div id="summary-list" style="margin-top: 1.5rem;">
+                <!-- Summary items will be injected by JavaScript -->
+            </div>
+            <div style="margin-top: 1.5rem; text-align: right; font-weight: 700; font-size: 1.2rem;">
+                Total: ₹<span id="summary-total">0</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div id="orderModal" class="modal">
+        <div class="modal-content">
+            <i class="fas fa-check-circle"></i>
+            <h2>Order Placed!</h2>
+            <p style="margin: 1rem 0;">Your order has been placed successfully! Please collect it from the counter in 15-20 minutes.</p>
+            <button class="btn" onclick="closeModal()">Back to Home</button>
+        </div>
+    </div>
+    <div id="qrModal" class="modal">
+        <div class="modal-content" style="text-align: center;">
+            <h2>Scan to Pay</h2>
+            <p style="margin: 1rem 0; font-size: 1.2rem;">Amount to Pay: ₹<span id="qr-amount" style="font-weight: bold; color: var(--primary-color);">0</span></p>
+            
+            <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=upi://pay?pa=cafeteria@upi&pn=Cafeteria" alt="Payment QR Code" style="margin: 1rem auto; display: block; border-radius: 10px; box-shadow: var(--shadow);">
+            
+            <p style="margin-bottom: 1.5rem; color: var(--light-text); font-size: 0.9rem;">Scan with GPay, PhonePe, or Paytm</p>
+            
+            <div style="display: flex; gap: 1rem; justify-content: center;">
+                <button class="btn" style="background-color: #2ecc71;" onclick="confirmPayment()">Payment Done</button>
+                <button class="btn" style="background-color: #e74c3c;" onclick="closeQrModal()">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
